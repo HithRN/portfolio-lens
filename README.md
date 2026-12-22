@@ -14,6 +14,8 @@ are a thin layer that passes user filters into SQL and renders the results.
 
 ---
 
+**Live demo:** https://portfolio-lens-six.vercel.app
+
 ## Web demo
 
 `web/` is a browser version for static hosting (Vercel). It loads the same synthetic
