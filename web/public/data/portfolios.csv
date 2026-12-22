@@ -1,0 +1,9 @@
+portfolio_id,portfolio_name,portfolio_type,base_currency,inception_date
+1,Balanced Portfolio 01,Balanced,USD,2024-08-01
+2,Growth Portfolio 02,Growth,USD,2024-08-01
+3,Income Portfolio 03,Income,USD,2024-08-01
+4,Global Equity Portfolio 04,Global Equity,EUR,2024-08-01
+5,Conservative Portfolio 05,Conservative,GBP,2024-08-01
+6,Aggressive Portfolio 06,Aggressive,USD,2024-08-01
+7,Diversified Portfolio 07,Diversified,EUR,2024-08-01
+8,Core Portfolio 08,Core,USD,2024-08-01

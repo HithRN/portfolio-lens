@@ -1,0 +1,9 @@
+.venv
+.idea
+.pytest_cache
+__pycache__
+.git
+.env
+INTERVIEW_*.md
+node_modules
+web/dist

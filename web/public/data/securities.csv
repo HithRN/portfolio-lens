@@ -1,0 +1,121 @@
+security_id,ticker,security_name,asset_class,sector,country
+1,SYQ0001,Synthetic REIT 001,REIT,Real Estate,France
+2,SYQ0002,Synthetic REIT 002,REIT,Real Estate,Japan
+3,SYQ0003,Synthetic Fixed Income 003,Fixed Income,Government,UK
+4,SYQ0004,Synthetic Cash 004,Cash,Government,US
+5,SYQ0005,Synthetic Fixed Income 005,Fixed Income,Government,France
+6,SYQ0006,Synthetic Equity 006,Equity,Materials,Australia
+7,SYQ0007,Synthetic Equity 007,Equity,Consumer,UK
+8,SYQ0008,Synthetic Fixed Income 008,Fixed Income,Government,Switzerland
+9,SYQ0009,Synthetic REIT 009,REIT,Real Estate,Canada
+10,SYQ0010,Synthetic Equity 010,Equity,Energy,US
+11,SYQ0011,Synthetic Equity 011,Equity,Consumer,Australia
+12,SYQ0012,Synthetic Fixed Income 012,Fixed Income,Government,Australia
+13,SYQ0013,Synthetic Fixed Income 013,Fixed Income,Government,France
+14,SYQ0014,Synthetic Cash 014,Cash,Government,Germany
+15,SYQ0015,Synthetic Commodity 015,Commodity,Utilities,Australia
+16,SYQ0016,Synthetic Equity 016,Equity,Energy,Japan
+17,SYQ0017,Synthetic Equity 017,Equity,Consumer,UK
+18,SYQ0018,Synthetic Fixed Income 018,Fixed Income,Government,Switzerland
+19,SYQ0019,Synthetic Cash 019,Cash,Government,France
+20,SYQ0020,Synthetic Equity 020,Equity,Communication,Germany
+21,SYQ0021,Synthetic Equity 021,Equity,Materials,UK
+22,SYQ0022,Synthetic Equity 022,Equity,Utilities,Japan
+23,SYQ0023,Synthetic Equity 023,Equity,Industrials,France
+24,SYQ0024,Synthetic Equity 024,Equity,Financials,Australia
+25,SYQ0025,Synthetic Fixed Income 025,Fixed Income,Government,US
+26,SYQ0026,Synthetic REIT 026,REIT,Real Estate,Germany
+27,SYQ0027,Synthetic REIT 027,REIT,Real Estate,Australia
+28,SYQ0028,Synthetic Equity 028,Equity,Energy,UK
+29,SYQ0029,Synthetic Equity 029,Equity,Utilities,Australia
+30,SYQ0030,Synthetic Equity 030,Equity,Financials,Australia
+31,SYQ0031,Synthetic Fixed Income 031,Fixed Income,Government,Australia
+32,SYQ0032,Synthetic Fixed Income 032,Fixed Income,Government,Germany
+33,SYQ0033,Synthetic Equity 033,Equity,Materials,Canada
+34,SYQ0034,Synthetic Equity 034,Equity,Industrials,UK
+35,SYQ0035,Synthetic Fixed Income 035,Fixed Income,Government,US
+36,SYQ0036,Synthetic Equity 036,Equity,Materials,Canada
+37,SYQ0037,Synthetic Fixed Income 037,Fixed Income,Government,Canada
+38,SYQ0038,Synthetic Fixed Income 038,Fixed Income,Government,France
+39,SYQ0039,Synthetic Fixed Income 039,Fixed Income,Government,Australia
+40,SYQ0040,Synthetic Equity 040,Equity,Healthcare,Germany
+41,SYQ0041,Synthetic Equity 041,Equity,Energy,Germany
+42,SYQ0042,Synthetic REIT 042,REIT,Real Estate,Japan
+43,SYQ0043,Synthetic Equity 043,Equity,Materials,US
+44,SYQ0044,Synthetic Equity 044,Equity,Communication,Germany
+45,SYQ0045,Synthetic Fixed Income 045,Fixed Income,Government,UK
+46,SYQ0046,Synthetic REIT 046,REIT,Real Estate,Canada
+47,SYQ0047,Synthetic Fixed Income 047,Fixed Income,Government,Japan
+48,SYQ0048,Synthetic REIT 048,REIT,Real Estate,Japan
+49,SYQ0049,Synthetic Equity 049,Equity,Energy,US
+50,SYQ0050,Synthetic Equity 050,Equity,Utilities,France
+51,SYQ0051,Synthetic Equity 051,Equity,Utilities,UK
+52,SYQ0052,Synthetic Equity 052,Equity,Communication,UK
+53,SYQ0053,Synthetic Fixed Income 053,Fixed Income,Government,Japan
+54,SYQ0054,Synthetic Equity 054,Equity,Consumer,UK
+55,SYQ0055,Synthetic Fixed Income 055,Fixed Income,Government,Germany
+56,SYQ0056,Synthetic Equity 056,Equity,Communication,US
+57,SYQ0057,Synthetic Equity 057,Equity,Energy,Switzerland
+58,SYQ0058,Synthetic Commodity 058,Commodity,Consumer,France
+59,SYQ0059,Synthetic Equity 059,Equity,Utilities,Switzerland
+60,SYQ0060,Synthetic REIT 060,REIT,Real Estate,Germany
+61,SYQ0061,Synthetic Equity 061,Equity,Utilities,France
+62,SYQ0062,Synthetic Equity 062,Equity,Healthcare,Japan
+63,SYQ0063,Synthetic Equity 063,Equity,Communication,France
+64,SYQ0064,Synthetic Equity 064,Equity,Financials,Australia
+65,SYQ0065,Synthetic Equity 065,Equity,Industrials,Japan
+66,SYQ0066,Synthetic Fixed Income 066,Fixed Income,Government,Australia
+67,SYQ0067,Synthetic Fixed Income 067,Fixed Income,Government,France
+68,SYQ0068,Synthetic Fixed Income 068,Fixed Income,Government,Japan
+69,SYQ0069,Synthetic Fixed Income 069,Fixed Income,Government,US
+70,SYQ0070,Synthetic Equity 070,Equity,Industrials,Australia
+71,SYQ0071,Synthetic Equity 071,Equity,Energy,UK
+72,SYQ0072,Synthetic Equity 072,Equity,Consumer,France
+73,SYQ0073,Synthetic Equity 073,Equity,Financials,UK
+74,SYQ0074,Synthetic Equity 074,Equity,Industrials,Germany
+75,SYQ0075,Synthetic Fixed Income 075,Fixed Income,Government,Switzerland
+76,SYQ0076,Synthetic Equity 076,Equity,Industrials,Canada
+77,SYQ0077,Synthetic Equity 077,Equity,Financials,Switzerland
+78,SYQ0078,Synthetic Equity 078,Equity,Consumer,Australia
+79,SYQ0079,Synthetic Equity 079,Equity,Healthcare,Japan
+80,SYQ0080,Synthetic Equity 080,Equity,Energy,Switzerland
+81,SYQ0081,Synthetic Fixed Income 081,Fixed Income,Government,Canada
+82,SYQ0082,Synthetic Equity 082,Equity,Consumer,Switzerland
+83,SYQ0083,Synthetic Equity 083,Equity,Healthcare,Australia
+84,SYQ0084,Synthetic Equity 084,Equity,Energy,Germany
+85,SYQ0085,Synthetic Commodity 085,Commodity,Materials,Canada
+86,SYQ0086,Synthetic Fixed Income 086,Fixed Income,Government,UK
+87,SYQ0087,Synthetic Equity 087,Equity,Industrials,France
+88,SYQ0088,Synthetic Equity 088,Equity,Healthcare,France
+89,SYQ0089,Synthetic Fixed Income 089,Fixed Income,Government,Switzerland
+90,SYQ0090,Synthetic Equity 090,Equity,Utilities,Canada
+91,SYQ0091,Synthetic Equity 091,Equity,Communication,UK
+92,SYQ0092,Synthetic Fixed Income 092,Fixed Income,Government,US
+93,SYQ0093,Synthetic Equity 093,Equity,Healthcare,Australia
+94,SYQ0094,Synthetic REIT 094,REIT,Real Estate,Switzerland
+95,SYQ0095,Synthetic Cash 095,Cash,Government,Germany
+96,SYQ0096,Synthetic Equity 096,Equity,Industrials,Canada
+97,SYQ0097,Synthetic Equity 097,Equity,Communication,Switzerland
+98,SYQ0098,Synthetic Equity 098,Equity,Consumer,US
+99,SYQ0099,Synthetic Equity 099,Equity,Communication,Switzerland
+100,SYQ0100,Synthetic Commodity 100,Commodity,Technology,France
+101,SYQ0101,Synthetic Commodity 101,Commodity,Healthcare,Switzerland
+102,SYQ0102,Synthetic Equity 102,Equity,Consumer,Germany
+103,SYQ0103,Synthetic REIT 103,REIT,Real Estate,Germany
+104,SYQ0104,Synthetic Equity 104,Equity,Industrials,Switzerland
+105,SYQ0105,Synthetic Fixed Income 105,Fixed Income,Government,US
+106,SYQ0106,Synthetic Equity 106,Equity,Technology,Switzerland
+107,SYQ0107,Synthetic Equity 107,Equity,Technology,US
+108,SYQ0108,Synthetic REIT 108,REIT,Real Estate,Switzerland
+109,SYQ0109,Synthetic Equity 109,Equity,Financials,Germany
+110,SYQ0110,Synthetic Commodity 110,Commodity,Industrials,US
+111,SYQ0111,Synthetic Equity 111,Equity,Financials,Switzerland
+112,SYQ0112,Synthetic Cash 112,Cash,Government,Australia
+113,SYQ0113,Synthetic Equity 113,Equity,Energy,UK
+114,SYQ0114,Synthetic Equity 114,Equity,Financials,UK
+115,SYQ0115,Synthetic Equity 115,Equity,Technology,France
+116,SYQ0116,Synthetic Equity 116,Equity,Healthcare,Canada
+117,SYQ0117,Synthetic Fixed Income 117,Fixed Income,Government,Australia
+118,SYQ0118,Synthetic Equity 118,Equity,Industrials,Australia
+119,SYQ0119,Synthetic Fixed Income 119,Fixed Income,Government,Australia
+120,SYQ0120,Synthetic Fixed Income 120,Fixed Income,Government,Australia

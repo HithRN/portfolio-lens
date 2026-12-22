@@ -14,6 +14,19 @@ are a thin layer that passes user filters into SQL and renders the results.
 
 ---
 
+## Web demo
+
+`web/` is a browser version for static hosting (Vercel). It loads the same synthetic
+data into PostgreSQL running in the browser ([PGlite](https://pglite.dev)) and runs the
+same files in `sql/`, so no server or database account is needed.
+
+```bash
+cd web
+npm install
+npm run dev      # local development
+npm test         # checks all 14 queries against results from a PostgreSQL server
+```
+
 ## Features
 
 - Portfolio overview with a KPI row (value, period return, benchmark return, top
@@ -203,6 +216,8 @@ constraints · indexes · parameterized queries.
 
 ## Known limitations
 
+- Portfolio growth in `performance.sql` and `benchmark_comparison.sql` is based on total
+  value, so it includes money added or withdrawn. It is not a time-weighted return.
 - Long-only; short positions are not supported.
 - Weighted-average cost basis (no FIFO/LIFO or lot-level tax accounting).
 - No FX conversion; `base_currency` is stored but values are reported in nominal

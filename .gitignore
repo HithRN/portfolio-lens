@@ -20,3 +20,11 @@ data/*.csv
 Thumbs.db
 .vscode/
 .idea/
+
+# Web version
+node_modules/
+web/dist/
+.vercel/
+
+.vercel
+.env*
